@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: black;
+    color: #fff;
+}
+
+.popa{
+    background-color: chocolate;
+    text-decoration: none;
+    border-radius: 40%;
+    color:#fff;
+}
+
+.popa:hover{
+    background-color: rgb(37, 0, 247);
+    color: red;
+}
+
+.naz{
+    text-align: center;
+}
+
+.text{
+    color: red;
+    text-align: center;
+}
